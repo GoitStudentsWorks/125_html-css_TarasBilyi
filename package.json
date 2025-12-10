@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/nine-pixels-team/",
+    "build": "vite build --base=/125_html-css_TarasBilyi/",
     "preview": "vite preview"
   },
   "devDependencies": {

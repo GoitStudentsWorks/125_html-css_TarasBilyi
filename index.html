@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/125_html-css_TarasBilyi/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoTote</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.css"
+      integrity="sha512-gnAN+RgTMylunXI7AMg+PtcUGpKZFkZJoFIkAWvdPFRrFJz3p2tx4+9xbjILRfN7CzoViMgS8vSf06fSQzWZjA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Fira+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/125_html-css_TarasBilyi/index.js"></script>
+    <link rel="stylesheet" crossorigin href="/125_html-css_TarasBilyi/assets/index-BNc8NZYQ.css">
+  </head>
+  <body>
+    <!-- header -->
+    <header class="header">
+  <div class="header-wrap container">
+    <nav class="header-nav">
+      <!-- logo -->
+      <a class="logo" href="./index.html">
+        <img class="logo-img" src="/125_html-css_TarasBilyi/assets/logo-_j7iQ4yD.svg" alt="Логотип" />
+      </a>
+
+      <!-- menu -->
+      <ul class="header-menu">
+        <li class="header-menu-item">
+          <a href="#about" class="header-menu-link">Про нас</a>
+        </li>
+        <li class="header-menu-item">
+          <a href="#advantages" class="header-menu-link">Переваги</a>
+        </li>
+        <li class="header-menu-item">
+          <a href="#assortment" class="header-menu-link">Асортимент</a>
+        </li>
+        <li class="header-menu-item">
+          <a href="#gallery" class="header-menu-link">Галерея</a>
+        </li>
+        <li class="header-menu-item">
+          <a href="#feedbacks" class="header-menu-link">Відгуки</a>
+        </li>
+        <li class="header-menu-item">
+          <a href="#support" class="header-menu-link">Контакти</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- contacts -->
+    <address class="header-contacts">
+      <ul class="header-contacts-list">
+        <li class="header-contacts-item">
+          <a href="tel:+380999091122" class="header-contacts-link">
+            +38 (099) 909 11 22
+          </a>
+        </li>
+        <li class="header-contacts-item">
+          <a href="mailto:hello@ecotote.com" class="header-contacts-link">
+            hello@ecotote.com
+          </a>
+        </li>
+      </ul>
+    </address>
+
+    <!-- burger -->
+    <button
+      class="burger-btn"
+      aria-label="Відкриває мобільне меню"
+      data-menu-open
+    >
+      <svg class="burger-btn-icon" width="32" height="32">
+        <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-burger"></use>
+      </svg>
+    </button>
+  </div>
+  <!-- mobile menu -->
+  <div class="mobile-menu" data-menu>
+    <div class="mobile-menu-container container">
+      <button class="btn-close" type="button" data-menu-close>
+        <svg width="32" height="32">
+          <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-close"></use>
+        </svg>
+      </button>
+
+      <nav class="mobile-menu-nav">
+        <!-- mobile logo -->
+        <a class="logo" href="./index.html">
+          <img class="logo-img" src="/125_html-css_TarasBilyi/assets/logo-_j7iQ4yD.svg" alt="Логотип" />
+        </a>
+
+        <!-- mobile nav -->
+        <ul class="mobile-menu-list">
+          <li>
+            <a class="mobile-menu-link" href="#about">Про нас</a>
+          </li>
+          <li>
+            <a class="mobile-menu-link" href="#advantages">Переваги</a>
+          </li>
+          <li>
+            <a class="mobile-menu-link" href="#assortment">Асортимент</a>
+          </li>
+          <li>
+            <a class="mobile-menu-link" href="#gallery">Галерея</a>
+          </li>
+          <li>
+            <a class="mobile-menu-link" href="#feedbacks">Відгуки</a>
+          </li>
+          <li>
+            <a class="mobile-menu-link" href="#support">Контакти</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- mobile contacts -->
+      <address class="mobile-menu-contacts">
+        <ul class="mobile-contacts-list">
+          <li>
+            <a class="mobile-contact-link" href="tel:+380999091122">
+              +38 (099) 909 11 22
+            </a>
+          </li>
+          <li>
+            <a class="mobile-contact-link" href="mailto:hello@ecotote.com">
+              hello@ecotote.com
+            </a>
+          </li>
+        </ul>
+      </address>
+    </div>
+  </div>
+</header>
+
+
+    <main>
+      <!-- hero -->
+      <section class="hero">
+  <div class="container hero-container">
+    <div class="hero-top">
+      <div class="hero-left">
+        <h1 class="hero-title">EcoTote — Стиль, що не шкодить планеті</h1>
+      </div>
+      <div class="hero-right">
+        <p class="hero-text">
+          Екологічні сумки для тих, хто дбає про майбутнє. Обирайте стиль та
+          відповідальність разом з EcoTote.
+        </p>
+        <a href="#assortment" class="hero-button">Купити зараз</a>
+      </div>
+    </div>
+
+    <picture>
+      <source
+        media="(min-width: 1440px)"
+        srcset="/125_html-css_TarasBilyi/assets/hero-CPQs8pgP.webp 1x, /125_html-css_TarasBilyi/assets/hero@2x-B2yWV7um.webp 2x"
+      />
+      <source
+        media="(min-width: 768px)"
+        srcset="/125_html-css_TarasBilyi/assets/tab-hero-CY5sQTRZ.webp 1x, /125_html-css_TarasBilyi/assets/tab-hero@2x-BCUhkD4L.webp 2x"
+      />
+      <img
+        fetchpriority="high"
+        class="hero-image"
+        src="../img/hero-image/mob-hero.webp"
+        srcset="/125_html-css_TarasBilyi/assets/mob-hero-F726uBya.webp 1x, /125_html-css_TarasBilyi/assets/mob-hero@2x-DVuL8z3q.webp 2x"
+        alt="EcoTote bags"
+      />
+    </picture>
+  </div>
+</section>
+
+
+      <!-- about -->
+      <section class="about" id="about">
+    <div class="container">
+      <h2 class="about-part">Природність</h2>
+      <h3 class="about-title">Турбота про планету</h3>
+      <p class="about-description">Ми використовуємо органічну бавовну, перероблений пластик, льон та коноплі для наших
+        сумок.</p>
+    </div>
+</section>
+
+
+      <!-- advantages -->
+      <section class="advantages" id="advantages">
+  <div class="container">
+    <p class="advantages-label">Переваги</p>
+
+    <h2 class="advantages-title">Чому обрати нас?</h2>
+
+    <p class="advantages-text">
+      Наші сумки виготовлені з екологічно чистих матеріалів, що забезпечують
+      стійкість і довговічність. Обираючи EcoTote, ви підтримуєте екологічну
+      відповідальність.
+    </p>
+
+    <ul class="advantages-list">
+      <li class="adv-item">
+        <picture>
+          <!-- mobile -->
+          <source
+            srcset="/125_html-css_TarasBilyi/assets/adv-1-mobile-BDuYdQrR.webp 1x, /125_html-css_TarasBilyi/assets/adv-1-mobile@2x-BnLjBGjm.webp 2x"
+            media="(max-width: 767px)"
+          />
+          <!-- tablet -->
+          <source
+            srcset="/125_html-css_TarasBilyi/assets/adv-1-tablet-DE71O5Vv.webp 1x, /125_html-css_TarasBilyi/assets/adv-1-tablet@2x-CpyyYhM8.webp 2x"
+            media="(max-width: 1439px)"
+          />
+          <!-- desktop -->
+          <img
+            class="adv-img"
+            loading="lazy"
+            src="/125_html-css_TarasBilyi/assets/adv-1-B50pRblS.webp"
+            srcset="/125_html-css_TarasBilyi/assets/adv-1@2x-DIbPqEvn.webp 2x"
+            alt="Органічні матеріали"
+          />
+        </picture>
+
+        <h3 class="adv-item-title">Стійкість та екологічність</h3>
+        <p class="adv-item-text">
+          Виготовлені з органічної бавовни та переробленого пластику.
+        </p>
+      </li>
+
+      <li class="adv-item">
+        <picture>
+          <!-- mobile -->
+          <source
+            srcset="/125_html-css_TarasBilyi/assets/adv-2-mobile-rwvvmp4J.webp 1x, /125_html-css_TarasBilyi/assets/adv-2-mobile@2x-BepH9v3U.webp 2x"
+            media="(max-width: 767px)"
+          />
+          <!-- tablet -->
+          <source
+            srcset="/125_html-css_TarasBilyi/assets/adv-2-tablet-_rHAsqYA.webp 1x, /125_html-css_TarasBilyi/assets/adv-2-tablet@2x-Csp1Yqfz.webp 2x"
+            media="(max-width: 1439px)"
+          />
+          <!-- desktop -->
+          <img
+            class="adv-img"
+            loading="lazy"
+            src="/125_html-css_TarasBilyi/assets/adv-2-mAiUNNmW.webp"
+            srcset="/125_html-css_TarasBilyi/assets/adv-2@2x-Rf72L6O4.webp 2x"
+            alt="Посилені шви"
+          />
+        </picture>
+
+        <h3 class="adv-item-title">Міцність і довговічність</h3>
+        <p class="adv-item-text">
+          Наші сумки мають посилені шви для тривалого використання.
+        </p>
+      </li>
+
+      <li class="adv-item">
+        <picture>
+          <!-- mobile -->
+          <source
+            srcset="/125_html-css_TarasBilyi/assets/adv-3-mobile-Ol_BMmYQ.webp 1x, /125_html-css_TarasBilyi/assets/adv-3-mobile@2x-7pFkXY2P.webp 2x"
+            media="(max-width: 767px)"
+          />
+          <!-- tablet -->
+          <source
+            srcset="/125_html-css_TarasBilyi/assets/adv-3-tablet-CbpG_rZd.webp 1x, /125_html-css_TarasBilyi/assets/adv-3-tablet@2x-Cv1jxJW6.webp 2x"
+            media="(max-width: 1439px)"
+          />
+          <!-- desktop -->
+          <img
+            class="adv-img"
+            loading="lazy"
+            src="/125_html-css_TarasBilyi/assets/adv-3-B3kuktxp.webp"
+            srcset="/125_html-css_TarasBilyi/assets/adv-3@2x-DLncNfQX.webp 2x"
+            alt="Мінімалістичний дизайн"
+          />
+        </picture>
+
+        <h3 class="adv-item-title">Стильний та сучасний дизайн</h3>
+        <p class="adv-item-text">
+          Мінімалістичні моделі в обмежених серіях для кожного стилю.
+        </p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+      <!-- assortment -->
+      <section class="assortment" id="assortment">
+  <div class="container">
+    <h2 class="assortment-title">Наші сумки</h2>
+    <ul class="our-bags">
+      <li class="our-bags-cards">
+        <picture class="our-bags-img">
+          <source
+            media="(min-width: 1440px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_01_d-CXaXrByh.webp 1x, /125_html-css_TarasBilyi/assets/Bag_01_d@2x-D7kCq5s5.webp 2x"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_01_t-ByPaC68f.webp 1x, /125_html-css_TarasBilyi/assets/Bag_01_t@2x-9Zmj-jEZ.webp 2x"
+          />
+          <source
+            media="(max-width: 767px)"
+            srcset="data:image/webp;base64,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 1x, /125_html-css_TarasBilyi/assets/Bag_01_m@2x-Dw4pGLcM.webp 2x"
+          />
+
+          <img
+            src="/125_html-css_TarasBilyi/assets/Bag_01_d-CXaXrByh.webp"
+            alt="EcoBag Classic"
+            width="310"
+            height="372"
+            loading="lazy"
+          />
+        </picture>
+        <div class="our-bags-text">
+          <h3 class="our-bags-title">EcoBag Classic</h3>
+          <p class="our-bags-descr">
+            Елегантна та містка сумка для щоденного використання.
+          </p>
+          <p class="our-bags-price">$25</p>
+        </div>
+        <button class="our-bags-button" type="button">Купити</button>
+      </li>
+      <li class="our-bags-cards">
+        <picture class="our-bags-img">
+          <source
+            media="(min-width: 1440px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_02_d-4yeFR-CM.webp 1x, /125_html-css_TarasBilyi/assets/Bag_02_d@2x-BiZExciH.webp 2x"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_02_t-Ekuvkr3H.webp 1x, /125_html-css_TarasBilyi/assets/Bag_02_t@2x-BVJTq838.webp 2x"
+          />
+          <source
+            media="(max-width: 767px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_02_m-_MgQGsLp.webp 1x, /125_html-css_TarasBilyi/assets/Bag_02_m@2x-DPhlSyRB.webp 2x"
+          />
+
+          <img
+            src="/125_html-css_TarasBilyi/assets/Bag_02_d-4yeFR-CM.webp"
+            alt="EcoTote Shopper"
+            width="310"
+            height="372"
+            loading="lazy"
+          />
+        </picture>
+        <div class="our-bags-text">
+          <h3 class="our-bags-title">EcoTote Shopper</h3>
+          <p class="our-bags-descr">
+            Ідеальна для покупок, з посиленими ручками.
+          </p>
+          <p class="our-bags-price">$30</p>
+        </div>
+        <button class="our-bags-button" type="button">Купити</button>
+      </li>
+      <li class="our-bags-cards">
+        <picture class="our-bags-img">
+          <source
+            media="(min-width: 1440px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_03_d-B12ALZPN.webp 1x, /125_html-css_TarasBilyi/assets/Bag_03_d@2x-BrgIz9M8.webp 2x"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_03_t-Nm9RnhnR.webp 1x, /125_html-css_TarasBilyi/assets/Bag_03_t@2x-HfRi77ew.webp 2x"
+          />
+          <source
+            media="(max-width: 767px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_03_m-75Vl3Va6.webp 1x, /125_html-css_TarasBilyi/assets/Bag_03_m@2x-BctXd78j.webp 2x"
+          />
+
+          <img
+            src="/125_html-css_TarasBilyi/assets/Bag_03_d-B12ALZPN.webp"
+            alt="EcoBackpack Urban"
+            width="310"
+            height="372"
+            loading="lazy"
+          />
+        </picture>
+        <div class="our-bags-text">
+          <h3 class="our-bags-title">EcoBackpack Urban</h3>
+          <p class="our-bags-descr">
+            Зручний рюкзак для міста з відділенням для ноутбука.
+          </p>
+          <p class="our-bags-price">$45</p>
+        </div>
+        <button class="our-bags-button" type="button">Купити</button>
+      </li>
+      <li class="our-bags-cards">
+        <picture class="our-bags-img">
+          <source
+            media="(min-width: 1440px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_04_d-CKZR0xwI.webp 1x, /125_html-css_TarasBilyi/assets/Bag_04_d@2x-CiA4WF5u.webp 2x"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_04_t-B8j0ERzu.webp 1x, /125_html-css_TarasBilyi/assets/Bag_04_t@2x-Zy587z1c.webp 2x"
+          />
+          <source
+            media="(max-width: 767px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_04_m-BPWwPw47.webp 1x, /125_html-css_TarasBilyi/assets/Bag_04_m@2x-9dbUhuUB.webp 2x"
+          />
+
+          <img
+            src="/125_html-css_TarasBilyi/assets/Bag_04_d-CKZR0xwI.webp"
+            alt="EcoCrossbody Mini"
+            width="310"
+            height="372"
+            loading="lazy"
+          />
+        </picture>
+        <div class="our-bags-text">
+          <h3 class="our-bags-title">EcoCrossbody Mini</h3>
+          <p class="our-bags-descr">
+            Компактна сумка через плече для найнеобхіднішого.
+          </p>
+          <p class="our-bags-price">$20</p>
+        </div>
+        <button class="our-bags-button" type="button">Купити</button>
+      </li>
+      <li class="our-bags-cards">
+        <picture class="our-bags-img">
+          <source
+            media="(min-width: 1440px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_05_d-B5wRyFL3.webp 1x, /125_html-css_TarasBilyi/assets/Bag_05_d@2x-iFpMcb81.webp 2x"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_05_t-mzL_Zd5c.webp 1x, /125_html-css_TarasBilyi/assets/Bag_05_t@2x-DRvB04fs.webp 2x"
+          />
+          <source
+            media="(max-width: 767px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_05_m-w8Z7uVGi.webp 1x, /125_html-css_TarasBilyi/assets/Bag_05_m@2x-Bmeh6vvg.webp 2x"
+          />
+
+          <img
+            src="/125_html-css_TarasBilyi/assets/Bag_05_d-B5wRyFL3.webp"
+            alt="EcoLunch Bag"
+            width="310"
+            height="372"
+            loading="lazy"
+          />
+        </picture>
+        <div class="our-bags-text">
+          <h3 class="our-bags-title">EcoLunch Bag</h3>
+          <p class="our-bags-descr">Стильна та практична сумка для обідів.</p>
+          <p class="our-bags-price">$15</p>
+        </div>
+        <button class="our-bags-button" type="button">Купити</button>
+      </li>
+      <li class="our-bags-cards">
+        <picture class="our-bags-img">
+          <source
+            media="(min-width: 1440px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_06_d-DBuowPzb.webp 1x, /125_html-css_TarasBilyi/assets/Bag_06_d@2x-DyPmRBxd.webp 2x"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_06_t-D_NSu8x6.webp 1x, /125_html-css_TarasBilyi/assets/Bag_06_t@2x-DzfIivOP.webp 2x"
+          />
+          <source
+            media="(max-width: 767px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_06_m-C-LsrQgS.webp 1x, /125_html-css_TarasBilyi/assets/Bag_06_m@2x-_FOLOL1Z.webp 2x"
+          />
+
+          <img
+            src="/125_html-css_TarasBilyi/assets/Bag_06_d-DBuowPzb.webp"
+            alt="EcoBeach Tote"
+            width="310"
+            height="372"
+            loading="lazy"
+          />
+        </picture>
+        <div class="our-bags-text">
+          <h3 class="our-bags-title">EcoBeach Tote</h3>
+          <p class="our-bags-descr">
+            Велика сумка для пляжних речей з водонепроникною підкладкою.
+          </p>
+          <p class="our-bags-price">$35</p>
+        </div>
+        <button class="our-bags-button" type="button">Купити</button>
+      </li>
+      <li class="our-bags-cards">
+        <picture class="our-bags-img">
+          <source
+            media="(min-width: 1440px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_07_d-BLxFNLI9.webp 1x, /125_html-css_TarasBilyi/assets/Bag_01_d@2x-D7kCq5s5.webp 2x"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_07_t-Bh7qk8tX.webp 1x, /125_html-css_TarasBilyi/assets/Bag_07_t@2x-CMoIJHMh.webp 2x"
+          />
+          <source
+            media="(max-width: 767px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_07_m-DG3d3nn2.webp 1x, /125_html-css_TarasBilyi/assets/Bag_07_m@2x-D_Ws5rOq.webp 2x"
+          />
+
+          <img
+            src="/125_html-css_TarasBilyi/assets/Bag_07_d-BLxFNLI9.webp"
+            alt="EcoTravel Duffle"
+            width="310"
+            height="372"
+            loading="lazy"
+          />
+        </picture>
+        <div class="our-bags-text">
+          <h3 class="our-bags-title">EcoTravel Duffle</h3>
+          <p class="our-bags-descr">
+            Містка дорожня сумка з додатковими кишенями.
+          </p>
+          <p class="our-bags-price">$60</p>
+        </div>
+        <button class="our-bags-button" type="button">Купити</button>
+      </li>
+      <li class="our-bags-cards">
+        <picture class="our-bags-img">
+          <source
+            media="(min-width: 1440px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_08_d-4dpWcO-C.webp 1x, /125_html-css_TarasBilyi/assets/Bag_08_d@2x-D1gsOVeK.webp 2x"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_08_t-BO_ZZ35Q.webp 1x, /125_html-css_TarasBilyi/assets/Bag_08_t@2x-CygWnyPF.webp 2x"
+          />
+          <source
+            media="(max-width: 767px)"
+            srcset="/125_html-css_TarasBilyi/assets/Bag_08_m-DzeInXm8.webp 1x, /125_html-css_TarasBilyi/assets/Bag_08_m@2x-Br0KO3pq.webp 2x"
+          />
+
+          <img
+            src="/125_html-css_TarasBilyi/assets/Bag_08_d-4dpWcO-C.webp"
+            alt="EcoKids Bag"
+            width="310"
+            height="372"
+            loading="lazy"
+          />
+        </picture>
+        <div class="our-bags-text">
+          <h3 class="our-bags-title">EcoKids Bag</h3>
+          <p class="our-bags-descr">Яскрава та зручна сумка для дітей.</p>
+          <p class="our-bags-price">$22</p>
+        </div>
+        <button class="our-bags-button" type="button">Купити</button>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+      <!-- gallery -->
+      <section id="gallery" class="gallery-section section">
+  <div class="container">
+    <h2 class="gallery-title">Галерея зображень</h2>
+    <h3 class="gallery-description">EcoTotes у повсякденному житті</h3>
+
+    <!-- ================= Desktop ================= -->
+    <ul class="gallery gallery-desktop">
+      <li class="column column-left">
+        <ul>
+          <li class="gallery-item item1">
+            <picture>
+              <source
+                media="(min-width:1440px)"
+                srcset="/125_html-css_TarasBilyi/assets/gal-desktop-1-B2xlqdH_.webp 1x, /125_html-css_TarasBilyi/assets/gal-desktop-1@2x-CNTgdHPU.webp 2x"
+              />
+              <img
+                src="/125_html-css_TarasBilyi/assets/gal-desktop-1-B2xlqdH_.webp"
+                alt="Image 1"
+                loading="lazy"
+              />
+            </picture>
+          </li>
+
+          <li class="gallery-item item2">
+            <picture>
+              <source
+                media="(min-width:1440px)"
+                srcset="/125_html-css_TarasBilyi/assets/gal-desktop-2-Cu-9xuxN.webp 1x, /125_html-css_TarasBilyi/assets/gal-desktop-2@2x-Bp1qLEEj.webp 2x"
+              />
+              <img
+                src="/125_html-css_TarasBilyi/assets/gal-desktop-2-Cu-9xuxN.webp"
+                alt="Image 2"
+                loading="lazy"
+              />
+            </picture>
+          </li>
+        </ul>
+      </li>
+
+      <li class="column column-middle">
+        <ul>
+          <li class="gallery-item item3">
+            <picture>
+              <source
+                media="(min-width:1440px)"
+                srcset="/125_html-css_TarasBilyi/assets/gal-desktop-3-sXOImIFj.webp 1x, /125_html-css_TarasBilyi/assets/gal-desktop-3@2x-BCkFVS0x.webp 2x"
+              />
+              <img
+                src="/125_html-css_TarasBilyi/assets/gal-desktop-3-sXOImIFj.webp"
+                alt="Image 3"
+                loading="lazy"
+              />
+            </picture>
+          </li>
+        </ul>
+      </li>
+
+      <li class="column column-right">
+        <ul>
+          <li class="gallery-item item4">
+            <picture>
+              <source
+                media="(min-width:1440px)"
+                srcset="/125_html-css_TarasBilyi/assets/gal-desktop-4-DjdZHFSh.webp 1x, /125_html-css_TarasBilyi/assets/gal-desktop-4@2x-CNxW0W1S.webp 2x"
+              />
+              <img
+                src="/125_html-css_TarasBilyi/assets/gal-desktop-4-DjdZHFSh.webp"
+                alt="Image 4"
+                loading="lazy"
+              />
+            </picture>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    <!-- ================= Tablet ================= -->
+    <ul class="gallery gallery-tablet">
+      <li class="column column-left">
+        <ul>
+          <li class="gallery-item item1">
+            <picture>
+              <source
+                media="(min-width:768px) and (max-width:1439px)"
+                srcset="/125_html-css_TarasBilyi/assets/gal-tablet-1-g1aXawxe.webp 1x, /125_html-css_TarasBilyi/assets/gal-tablet-1@2x-BbY3O0Sg.webp 2x"
+              />
+              <img
+                src="/125_html-css_TarasBilyi/assets/gal-tablet-1-g1aXawxe.webp"
+                alt="Image 1"
+                loading="lazy"
+              />
+            </picture>
+          </li>
+
+          <li class="gallery-item item4">
+            <picture>
+              <source
+                media="(min-width:768px) and (max-width:1439px)"
+                srcset="/125_html-css_TarasBilyi/assets/gal-tablet-4-CONGc4nC.webp 1x, /125_html-css_TarasBilyi/assets/gal-tablet-4@2x-C_JQcXev.webp 2x"
+              />
+              <img
+                src="/125_html-css_TarasBilyi/assets/gal-tablet-4-CONGc4nC.webp"
+                alt="Image 4"
+                loading="lazy"
+              />
+            </picture>
+          </li>
+        </ul>
+      </li>
+
+      <li class="column column-right">
+        <ul>
+          <li class="gallery-item item3">
+            <picture>
+              <source
+                media="(min-width:768px) and (max-width:1439px)"
+                srcset="/125_html-css_TarasBilyi/assets/gal-tablet-3-Bcja90hT.webp 1x, /125_html-css_TarasBilyi/assets/gal-tablet-3@2x-CpiHhhDo.webp 2x"
+              />
+              <img
+                src="/125_html-css_TarasBilyi/assets/gal-tablet-3-Bcja90hT.webp"
+                alt="Image 3"
+                loading="lazy"
+              />
+            </picture>
+          </li>
+
+          <li class="gallery-item item2">
+            <picture>
+              <source
+                media="(min-width:768px) and (max-width:1439px)"
+                srcset="/125_html-css_TarasBilyi/assets/gal-tablet-2-CSO5LawU.webp 1x, /125_html-css_TarasBilyi/assets/gal-tablet-2@2x-Dl7cvEWi.webp 2x"
+              />
+              <img
+                src="/125_html-css_TarasBilyi/assets/gal-tablet-2-CSO5LawU.webp"
+                alt="Image 2"
+                loading="lazy"
+              />
+            </picture>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    <!-- ================= Mobile ================= -->
+    <ul class="gallery gallery-mobile">
+      <li class="gallery-item item2">
+        <picture>
+          <source
+            media="(max-width:767px)"
+            srcset="/125_html-css_TarasBilyi/assets/gal-mobile-2-D9KxsNg7.webp 1x, /125_html-css_TarasBilyi/assets/gal-mobile-2@2x-B5iPfsr-.webp 2x"
+          />
+          <img
+            src="/125_html-css_TarasBilyi/assets/gal-mobile-2-D9KxsNg7.webp"
+            alt="Image 2"
+            loading="lazy"
+          />
+        </picture>
+      </li>
+
+      <li class="gallery-item item3">
+        <picture>
+          <source
+            media="(max-width:767px)"
+            srcset="/125_html-css_TarasBilyi/assets/gal-mobile-3-CFGR5fWm.webp 1x, /125_html-css_TarasBilyi/assets/gal-mobile-3@2x-CcY7Ucp-.webp 2x"
+          />
+          <img
+            src="/125_html-css_TarasBilyi/assets/gal-mobile-3-CFGR5fWm.webp"
+            alt="Image 3"
+            loading="lazy"
+          />
+        </picture>
+      </li>
+
+      <li class="gallery-item item4">
+        <picture>
+          <source
+            media="(max-width:767px)"
+            srcset="/125_html-css_TarasBilyi/assets/gal-mobile-4-MqX90p7-.webp 1x, /125_html-css_TarasBilyi/assets/gal-mobile-4@2x-5Lx1P9JT.webp 2x"
+          />
+          <img
+            src="/125_html-css_TarasBilyi/assets/gal-mobile-4-MqX90p7-.webp"
+            alt="Image 4"
+            loading="lazy"
+          />
+        </picture>
+      </li>
+
+      <li class="gallery-item item1">
+        <picture>
+          <source
+            media="(max-width:767px)"
+            srcset="/125_html-css_TarasBilyi/assets/gal-mobile-1-DvQyiwAV.webp 1x, /125_html-css_TarasBilyi/assets/gal-mobile-1@2x-DCta_Jrj.webp 2x"
+          />
+          <img
+            src="/125_html-css_TarasBilyi/assets/gal-mobile-1-DvQyiwAV.webp"
+            alt="Image 1"
+            loading="lazy"
+          />
+        </picture>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+      <!-- feedbacks -->
+      <section class="feedbacks" id="feedbacks">
+  <div class="container">
+    <h2 class="feedbacks-title">Що говорять наші клієнти</h2>
+
+    <ul class="feedbacks-list">
+      <li class="feedbacks-item">
+        <ul class="stars-list">
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+        </ul>
+
+        <p class="feedbacks-descr">
+          Сумка дуже зручна та стильна, використовую щодня!
+        </p>
+
+        <p class="feedbacks-name">Анна</p>
+      </li>
+
+      <li class="feedbacks-item">
+        <ul class="stars-list">
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+        </ul>
+
+        <p class="feedbacks-descr">
+          Відмінна якість матеріалів, приємно здивована.
+        </p>
+
+        <p class="feedbacks-name">Ігор</p>
+      </li>
+
+      <li class="feedbacks-item">
+        <ul class="stars-list">
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+        </ul>
+
+        <p class="feedbacks-descr">
+          Сумка повністю відповідає опису, рекомендую!
+        </p>
+
+        <p class="feedbacks-name">Олена</p>
+      </li>
+
+      <li class="feedbacks-item">
+        <ul class="stars-list">
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star-fillled"></use>
+            </svg>
+          </li>
+          <li class="stars-item">
+            <svg class="feedbacks-icon" width="24" height="24">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-star"></use>
+            </svg>
+          </li>
+        </ul>
+
+        <p class="feedbacks-descr">Швидка доставка та гарне обслуговування.</p>
+
+        <p class="feedbacks-name">Сергій</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+      <!-- support -->
+      <section class="support" id="support">
+  <div class="container support-container">
+    <div class="support-wrap">
+      <h2 class="support-title">Залишились питання? Зв'яжіться з нами!</h2>
+      <h3 class="support-subtitle">Ми тут, щоб допомогти!</h3>
+      <form name="support-form" autocomplete="off">
+        <div class="entry-field">
+          <label class="support-label" for="name">Ім'я</label>
+          <div class="inp-wrp">
+            <input
+              class="support-input inp"
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Іван"
+              pattern="^[A-Za-zА-Яа-яІіЇїЄє']{5,64}$"
+              required
+            />
+            <p class="text-invalid">Invalid name, try again</p>
+          </div>
+        </div>
+        <div class="entry-field">
+          <label class="support-label" for="email">Електронна пошта</label>
+          <div class="inp-wrp">
+            <input
+              class="support-input inp"
+              type="email"
+              name="email"
+              id="email"
+              placeholder="hello@ecotote.com"
+              pattern="([A-z0-9_.-]{1,})@([A-z0-9_.-]{1,}).([A-z]{2,8})"
+              required
+            />
+            <p class="text-invalid">Invalid email, try again</p>
+          </div>
+        </div>
+        <div class="entry-field">
+          <label class="support-label comment" for="comment"
+            >Повідомлення</label
+          >
+          <textarea
+            class="support-comment inp"
+            name="comment"
+            id="comment"
+            placeholder="Введіть своє повідомлення..."
+            maxlength="500"
+          ></textarea>
+        </div>
+        <button class="button-send" type="submit">Надіслати</button>
+      </form>
+    </div>
+    <div class="support-img"></div>
+  </div>
+</section>
+
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+  <div class="footer-container container">
+    <div class="footer-nav">
+      <a class="footer-logo" href="./index.html">
+        <img class="footer-logo-img" src="/125_html-css_TarasBilyi/assets/logo-_j7iQ4yD.svg" alt="Логотип" />
+      </a>
+
+      <ul class="footer-menu">
+        <li class="footer-menu-item">
+          <a href="#about" class="footer-menu-link">Про нас</a>
+        </li>
+        <li class="footer-menu-item">
+          <a href="#advantages" class="footer-menu-link">Переваги</a>
+        </li>
+        <li class="footer-menu-item">
+          <a href="#assortment" class="footer-menu-link">Асортимент</a>
+        </li>
+        <li class="footer-menu-item">
+          <a href="#gallery" class="footer-menu-link">Галерея</a>
+        </li>
+        <li class="footer-menu-item">
+          <a href="#feedbacks" class="footer-menu-link">Відгуки</a>
+        </li>
+        <li class="footer-menu-item">
+          <a href="#support" class="footer-menu-link">Контакти</a>
+        </li>
+      </ul>
+
+      <ul class="footer-socials">
+        <li class="footer-socials-items">
+          <a
+            href="https://www.instagram.com/"
+            aria-label="Відкриває instagram"
+            target="_blank"
+            class="footer-socials-links"
+          >
+            <svg class="footer-socials-icon" width="32" height="32">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-instagram"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="footer-socials-items">
+          <a
+            href="https://www.linkedin.com/"
+            aria-label="Відкриває linkedin"
+            target="_blank"
+            class="footer-socials-links"
+          >
+            <svg class="footer-socials-icon" width="32" height="32">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-linkedIn"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="footer-socials-items">
+          <a
+            href="https://www.youtube.com/"
+            aria-label="Відкриває youtube"
+            target="_blank"
+            class="footer-socials-links"
+          >
+            <svg class="footer-socials-icon" width="32" height="32">
+              <use href="/125_html-css_TarasBilyi/assets/icons-BR-evNJp.svg#icon-youtube"></use>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer-info">
+      <address class="footer-contacts">
+        <ul class="footer-contacts-list">
+          <li class="footer-contacts-items">
+            <a class="footer-contact-link" href="tel:+380999091122">
+              +38 (099) 909 11 22
+            </a>
+          </li>
+          <li class="footer-contacts-items">
+            <a class="footer-contact-link" href="mailto:hello@ecotote.com">
+              hello@ecotote.com
+            </a>
+          </li>
+        </ul>
+      </address>
+    </div>
+    <p class="copyright">&copy; 2025 EcoTote. Всі права захищені.</p>
+  </div>
+</footer>
+
+
+  </body>
+</html>
